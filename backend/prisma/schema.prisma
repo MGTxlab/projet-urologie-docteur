@@ -1,0 +1,19 @@
+// This is your Prisma schema file
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Doctor {
+  id          Int      @id @default(autoincrement())
+  firstName   String
+  lastName    String
+  specialty   String   @default("Urologue")
+  description String   @db.Text
+  address     String?
+  phone       String?
+  createdAt   DateTime @default(now())
+}

@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    container_name: postgres_urologie
+    restart: always
+    environment:
+      POSTGRES_USER: user_urology
+      POSTGRES_PASSWORD: password_urology
+      POSTGRES_DB: db_urology
+    ports:
+      - "5444:5432" # On change 5432 par 5444 à l'extérieur
+    volumes:
+      - postgres_data_new:/var/lib/postgresql/data # Nouveau volume pour être sûr
+volumes:
+  postgres_data_new:
