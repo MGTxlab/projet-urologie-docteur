@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "fda79140-72b7-4d87-816a-68ac1fd437fc"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -30,7 +31,20 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "public/vendor/bootstrap/css/bootstrap-reboot.min.css",
+              "public/vendor/bootstrap/css/bootstrap.min.css",
+              "public/vendor/bootstrap-icons/bootstrap-icons.css",
+              "node_modules/aos/dist/aos.css",
+              "public/css/main.css"
+            ],
+            "scripts": [
+              "node_modules/aos/dist/aos.js",
+              "public/vendor/bootstrap/js/bootstrap.bundle.min.js",
+              "public/vendor/aos/aos.js",
+              "public/vendor/purecounter/purecounter_vanilla.js",
+              "public/vendor/glightbox/js/glightbox.min.js",
+              "public/js/main.js"
             ],
             "server": "src/main.server.ts",
             "outputMode": "server",
